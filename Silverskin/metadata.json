@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [{"Name": "splicer scorn (voidrane)"}],
+        "Category": "",
+        "Description": "Silverskin: brushed silver panel, black popup header bars, a black active-task block and round white slider knobs",
+        "EnabledByDefault": true,
+        "Id": "Silverskin",
+        "License": "GPL-3.0-or-later",
+        "Name": "Silverskin",
+        "Version": "1.0",
+        "Website": "https://github.com/numbpill3d/silverskin-plasma"
+    },
+    "X-Plasma-API": "5.0"
+}
